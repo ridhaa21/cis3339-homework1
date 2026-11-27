@@ -8,13 +8,13 @@ The application allows users to manage student records, courses, and student enr
 
 ## Technologies Used
 
-- **Frontend:** Vue 3, JavaScript, HTML, CSS
-- **Frontend Build Tool:** Vite
-- **Routing:** Vue Router
-- **State Management:** Pinia
-- **Backend:** Node.js and Express.js
-- **Database:** MongoDB Community Edition
-- **ODM:** Mongoose
+- Frontend: Vue 3, JavaScript, HTML, CSS
+- Frontend Build Tool: Vite
+- Routing: Vue Router
+- State Management: Pinia
+- Backend: Node.js and Express.js
+- Database: MongoDB Community Edition
+- ODM: Mongoose
 
 ## Features
 
